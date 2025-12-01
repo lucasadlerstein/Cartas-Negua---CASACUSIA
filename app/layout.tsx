@@ -44,7 +44,16 @@ export const metadata: Metadata = {
     title: "Cartas Neguá | Un juego para hablar en serio jugando",
     description: "Un mazo de cartas para encender conversaciones profundas y entender que todos somos fueguitos.",
   },
-    generator: 'v0.app'
+  generator: 'v0.app',
+    metadataBase: new URL("https://cartas.casacusia.org"),
+  alternates: {
+    canonical: "/",
+  },
+  robots: {
+    index: true,
+    follow: true,
+  },
+
 }
 
 export const viewport: Viewport = {

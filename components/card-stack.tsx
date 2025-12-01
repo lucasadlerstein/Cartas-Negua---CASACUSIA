@@ -231,7 +231,7 @@ export function CardStack() {
               className="w-full bg-violet hover:bg-violet/90 text-white font-bold rounded-xl text-base"
               asChild
             >
-              <a href="https://wa.me/5491133301464">Regalar otro mazo</a>
+              <a href="https://wa.me/5491133301464?text=Quiero%20conseguir%20Cartas%20Negua">Regalar otro mazo</a>
             </Button>
           </div>
 
@@ -267,7 +267,7 @@ export function CardStack() {
             className="w-full bg-white text-turquoise hover:bg-white/90 font-semibold rounded-xl"
             asChild
           >
-            <a href="https://wa.me/5491133301464" target="_blank" rel="noopener noreferrer">
+            <a href="https://wa.me/5491133301464?text=Quiero%20conseguir%20Cartas%20Negua" target="_blank" rel="noopener noreferrer">
               Conseguir un mazo
             </a>
           </Button>
